@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12, <4.0"
 
 [[package]]
@@ -516,7 +516,7 @@ wheels = [
 
 [[package]]
 name = "rapidpro-dash"
-version = "1.23.2"
+version = "1.23.3"
 source = { editable = "." }
 dependencies = [
     { name = "celery", extra = ["redis"] },

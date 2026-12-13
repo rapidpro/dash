@@ -1,3 +1,7 @@
+## v1.23.3 (2026-12-13)
+ * Run CI against PostgreSQL 18
+ * Update django to 6.1.4
+
 ## v1.23.2 (2026-10-26)
  * Update urllib3 to 2.8.0, certifi to 2026.10.19 and pillow to 13.0.0
  * Drop .gitignore entries for the retired deploy tooling
