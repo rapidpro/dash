@@ -18,7 +18,7 @@ requires-python = ">=3.12,<4.0"
 
 dependencies = [
     "Django (>= 6.0.8,< 6.2)",
-    "celery[redis] ~= 5.5.3",
+    "celery[redis] (>=5.5.3,<5.8)",
     "django-compressor >= 4.0",
     "django-timezone-field >= 7.2.2",
     "Pillow >= 12.2.0",
@@ -28,7 +28,7 @@ dependencies = [
     "rapidpro-python (>=2.22.2,<3.0.0)",
     "smartmin (>=6.2.3,<6.3.0)",
     "sorl-thumbnail >= 12.9.0",
-    "django-valkey (>=0.2.1,<0.3.0)",
+    "django-valkey (>=0.2.1,<0.6.0)",
 ]
 
 [project.optional-dependencies]
