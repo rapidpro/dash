@@ -1,3 +1,6 @@
+## v1.23.4 (2026-12-14)
+ * Update celery, django-valkey and sorl-thumbnail
+
 ## v1.23.3 (2026-12-13)
  * Run CI against PostgreSQL 18
  * Update django to 6.1.4
