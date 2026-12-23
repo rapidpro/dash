@@ -1,3 +1,7 @@
+## v1.23.5 (2026-12-23)
+ * Refresh locked dependencies, including updating sqlparse to 0.6.1
+ * Limit the permissions of workflow tokens
+
 ## v1.23.4 (2026-12-14)
  * Update celery, django-valkey and sorl-thumbnail
 

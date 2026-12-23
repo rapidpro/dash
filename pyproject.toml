@@ -1,6 +1,6 @@
 [project]
 name = "rapidpro-dash"
-version = "1.23.4"
+version = "1.23.5"
 description = "Support library for RapidPro dashboards"
 authors = [
     {"name" = "Nyaruka", "email" = "code@nyaruka.com"}

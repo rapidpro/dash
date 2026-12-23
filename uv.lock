@@ -627,7 +627,7 @@ wheels = [
 
 [[package]]
 name = "rapidpro-dash"
-version = "1.23.4"
+version = "1.23.5"
 source = { editable = "." }
 dependencies = [
     { name = "celery", extra = ["redis"] },
