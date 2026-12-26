@@ -130,3 +130,11 @@ class InitTest(DashTest):
 
         self.assertTrue(is_dict_equal({"a": 1, "b": 2}, {"a": 1, "b": 2, "c": None}, ignore_none_values=True))
         self.assertFalse(is_dict_equal({"a": 1, "b": 2}, {"a": 1, "b": 2, "c": None}, ignore_none_values=False))
+
+    def test_is_dict_equal_with_selected_keys(self):
+        left = {"a": 1, "b": 2}
+        right = {"a": 1, "b": 3}
+
+        self.assertTrue(is_dict_equal(left, right, keys=iter(["a"])))
+        self.assertTrue(is_dict_equal(left, right, keys=[], ignore_none_values=False))
+        self.assertFalse(is_dict_equal(left, right, keys=None, ignore_none_values=False))
